@@ -4,44 +4,44 @@ const EMAIL = 'sautiasali@gmail.com';
 
 const TRACKS = [
 ['Anatomy of the Riot','Love-hate relationship with systems: tension building to liberative revolt.','About 90–100 BPM, heavy stomp',[
-['Verse 1 (uneasy)',`Do you feel the tension?
+['Verse 1',`Do you feel the tension?
 Do you love the pain?
 Do you feel the tension?
 I feel the same.
 Breathe in slow,
 There's nowhere left to go,
 If I...`],
-['Pre-chorus (building)',`Do you feel the tension?
+['Pre-chorus',`Do you feel the tension?
 Do you love the pain?
 Cause I can fulfil.`],
-['Chorus (defiant)',`They want us quiet,
+['Chorus',`They want us quiet,
 They want us numb,
 We crave the riot,
 What have we become?`],
-['Verse 2 (restless)',`Chains on your skin,
+['Verse 2',`Chains on your skin,
 When will we get out?
 Chains on your mind,
 Will we figure it out?
 We're closing in,
 I can feel it in the air.
 Nowhere left to hide,`],
-['Pre-chorus (building)',`Do you feel the tension?
+['Pre-chorus',`Do you feel the tension?
 Do you love the pain?
 Cause I can fulfil
 Do you feel the tension?
 Cause I can fulfil.`],
-['Chorus (defiant, live return)',`They want us quiet,
+['Chorus',`They want us quiet,
 They want us numb,
 We crave the riot,
 What have we become?`],
-['Bridge (vocal) (haunting)',`Ooh ooh ooh ooh...`],
-['Outro (release)',`Do you feel the tension?
+['Bridge',`Ooh ooh ooh ooh...`],
+['Outro',`Do you feel the tension?
 Do you love the pain?
 Cause I can fulfil.
 Do you feel the tension?
 Cause I can fulfil.`]]],
 ["Can't stop the Love",'Stubborn resilience: refusing to let hardship sour good things.','About 110–120 BPM, driving groove, hook-heavy',[
-['Verse 1 (confessional)',`I said it long ago,
+['Verse 1',`I said it long ago,
 I'm a sucker for this Love thing,
 It beats me black and blue,
 But I somehow find my way back,
@@ -49,49 +49,49 @@ Wanasema I'm delusional,
 Maybe it's part of my usual,
 Naona nikihata tena, I might fall again.
 But I'm grown, grown enough to, figure it out.`],
-['Refrain (wry)',`But will I? No. But will I?
-Hii shit ni ngumu.`],
-['Pre-chorus (determined)',`I said it, I've said it long enough now,
+['Pre-chorus',`But will I? No. But will I?
+Hii shit ni ngumu.
+I said it, I've said it long enough now,
 But I'll say it, I'll say it one more time now`],
-['Chorus (joyful)',`Did I make love, spread love,
+['Chorus',`Did I make love, spread love,
 Just long enough to stop hate?
 Did I make love, spread love,
 Just strong enough to stop hate?
 Can't stop the love,
 Can't stop the love now,
 It's strong enough to stop hate.`],
-['Verse 2 (questioning)',`If the truth is even better,
+['Verse 2',`If the truth is even better,
 Why does my pain make me feel better?
 Say what I want, say what I need,
 Keep on taking my time,
 Say what I want, say what I need.
 I just keep changing my mind.`],
-['Refrain (wry)',`I'm grown, grown enough to, figure it out.
+['Pre-chorus',`I'm grown, grown enough to, figure it out.
 But will I? No. But will I?
-Hii shit ni ngumu.`],
-['Pre-chorus (determined)',`I said it, I've said it long enough now,
+Hii shit ni ngumu.
+I said it, I've said it long enough now,
 But I'll say it, I'll say it one more time now`],
-['Chorus (joyful)',`Did I make love, spread love,
+['Chorus',`Did I make love, spread love,
 Just long enough to stop hate?
 Did I make love, spread love,
 Just strong enough to stop hate?`],
-['Outro (tender)',`Give my all till I resent
+['Outro',`Give my all till I resent
 Every little prayer, I ever made`]]],
 ['Liturgy of Ashes','Surrendering to exhaustion: old structures burn to a clean slate.','About 75–85 BPM, brooding pulse, heavy peak',[
-['Verse 1 (cold)',`I feel these cold walls...
+['Verse 1',`I feel these cold walls...
 Paper thin.
 Thick smoke.
 Nowhere left
 To begin.`],
-['Pre-chorus (sinking)',`In the dark...
+['Pre-chorus',`In the dark...
 We come apart.
 We keep breathing dust.
 What have we become?
 Heavy air.
-Standing there...`],
-['Hook (erupting)',`Just let it burn (growl)
+Standing there...
+Just let it burn (growl)
 Just let it burn.`],
-['Chorus (surrender)',`To no return.
+['Chorus',`To no return.
 Flicker out.
 In and Out.
 Here and Gone.
@@ -99,16 +99,16 @@ Flicker out.
 Drown the doubt.
 Die alone.
 Just let it burn.`],
-['Verse 2 (drifting)',`I see these cold lights...
+['Verse 2',`I see these cold lights...
 Drifting down.
 Black water.
 Where will I drown?`],
-['Pre-chorus (hollow)',`In the quiet...
+['Pre-chorus',`In the quiet...
 We bleed out.
 We keep chasing ghosts.
 What is this about?
 Losing air...`],
-['Chorus (erupting, live return)',`To no return.
+['Chorus',`To no return.
 Flicker out.
 In and Out.
 Here and Gone.
@@ -116,42 +116,42 @@ Flicker out.
 Drown the doubt.
 Die alone.
 Just let it burn.`],
-['Bridge (live growl) (primal)',`Pull me under.
+['Bridge',`Pull me under.
 Sinking deep.
 Shadows crawl.
 Never sleep.`],
-['Outro (fading)',`Flicker out.
+['Outro',`Flicker out.
 In and Out.
 Here and Gone.
 ...Gone.`]]],
 ["Maybe maybe it's a good Life",'Gratitude, healing, peace while striving for better: a humane legacy.','Tempo TBD, emotional breather',[
-['Verse 1 (hopeful)',`when we go to heaven and they see me,
+['Verse 1',`when we go to heaven and they see me,
 hawatauliza ni aje?
 And when I'm awake, all I spread is healing,
 And when I'm away they'll never forget the feeling,`],
-['Pre-chorus (grateful)',`Of being alive and being grateful...
+['Pre-chorus',`Of being alive and being grateful...
 How did we make it overnight?`],
-['Chorus (uplifted)',`Be unto you, I'm alive again.
+['Chorus',`Be unto you, I'm alive again.
 Maybe it's proof enough that I have a good life.
 Be unto you, Living, I'm not dead,
 Maybe it's proof enough that I have a good life;
 Good Lord, I... I might be right,
 Maybe it's proof enough that I have a good life.`],
-['Verse 2 (reflective)',`And if I do, just scan through my mind.
+['Verse 2',`And if I do, just scan through my mind.
 And leave the whispers of things I'll never leave behind,
 I wanna be as good as you,
 Nahitaji kuwa mtakatifu,`],
-['Pre-chorus (peaceful)',`Peace be unto you,
+['Pre-chorus',`Peace be unto you,
 Peace be unto you,`],
-['Final chorus (celebratory)',`Be unto you, I'm alive again,
+['Chorus',`Be unto you, I'm alive again,
 Maybe it's proof enough that I have a good life;
 Good Lord, I, might be right,
 Maybe it's proof enough that I have a good life.`],
-['Outro (serene)',`I'm in love again
+['Outro',`I'm in love again
 Maybe that's proof enough that I had a good life...
 Maybe that's proof.`]]]];
 
-const MOOD = {'uneasy': 'cloud-haze2', 'building': 'lightning-charge', 'defiant': 'fire', 'restless': 'link-45deg', 'haunting': 'soundwave', 'release': 'stars', 'confessional': 'heartbreak', 'wry': 'chat-quote', 'determined': 'arrow-repeat', 'joyful': 'heart-fill', 'questioning': 'question-circle', 'tender': 'flower1', 'cold': 'snow', 'sinking': 'arrow-down-circle', 'erupting': 'fire', 'surrender': 'wind', 'drifting': 'water', 'hollow': 'circle', 'primal': 'lightning', 'fading': 'hourglass-bottom', 'hopeful': 'sunrise', 'grateful': 'gift', 'uplifted': 'sun', 'reflective': 'moon-stars', 'peaceful': 'flower2', 'celebratory': 'balloon', 'serene': 'feather'};
+const PART = {'Verse':'music-note','Pre-chorus':'arrow-up-right','Chorus':'music-note-beamed','Bridge':'shuffle','Outro':'flag','Intro':'play'};
 const icon = n => `<i class="bi bi-${n}" aria-hidden="true"></i> `;
 const TRACK_ICON = {'Anatomy of the Riot':'fire',"Can't stop the Love":'heart-fill','Liturgy of Ashes':'moon-stars','Maybe maybe it\'s a good Life':'sun'};
 const $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s);
@@ -164,7 +164,7 @@ $('#trackList').innerHTML = TRACKS.map(([name,theme,feel,parts]) => `
 <details name="track"><summary>${icon(TRACK_ICON[name])}${esc(name)}</summary>
 <p>${theme}</p><p class="mute">${feel}</p>
 ${box('song:'+name,'I have learned my part')}
-<details><summary>${icon('file-earmark-music')}Lyrics</summary><div class="lyrics">${parts.map(([h,t]) => `<p><b>${icon(MOOD[(h.match(/\((\w+)/)||[])[1]] || 'music-note')}${h}</b>${t}</p>`).join('')}</div></details>
+<details><summary>${icon('file-earmark-music')}Lyrics</summary><div class="lyrics">${parts.map(([h,t]) => `<p><b>${icon(PART[h.split(' ')[0]] || 'music-note')}${h}</b>${t}</p>`).join('')}</div></details>
 <button class="alt" data-suggest="BPM or live note" data-track="${esc(name)}">Suggest BPM or note</button></details>`).join('');
 $('#song').innerHTML += TRACKS.map(t => `<option>${esc(t[0])}</option>`).join('');
 $('#prep').innerHTML = ['Learn my parts','Dial in my tone or groove','Shortlist covers'].map((t,i) => box('prep:'+i,t)).join('');
@@ -230,7 +230,7 @@ $('#form').onsubmit = async e => {
   const s = { name:$('#who').value, type:$('#type').value, song:$('#song').value, text:[...[...$$('#extra [data-l]')].filter(f => f.value.trim()).map(f => `${f.dataset.l}: ${f.value.trim()}`), $('#text').value.trim()].filter(Boolean).join('\n'), link:$('#link').value };
   if (!s.text) return $('#text').focus();
   if (s.type === 'Cover song' && !okLink(s.link)) { $('#status').textContent = 'Add a YouTube or Spotify link for the cover.'; return $('#link').focus(); }
-  const to = $('#to').value;
+  const pick = $('#to').value, to = { Wilson: 'a4astudios@gmail.com', Skylar: 'lorayne911@gmail.com' }[pick];  if (pick && !to) s.text = `For ${pick}: ${s.text}`;
   if (to) {
     location.href = `mailto:${to}?subject=${encodeURIComponent('Band Bible: ' + s.type)}&body=${encodeURIComponent(`${s.name}\n${s.song}\n${s.text}\n${s.link}`)}`;
     $('#status').textContent = 'Finish sending in your email app.'; return;

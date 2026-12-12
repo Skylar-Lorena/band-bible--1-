@@ -1,5 +1,5 @@
 // Network first, so updates show when online; cached copy when offline.
-const CACHE = 'band-bible-v7';
+const CACHE = 'band-bible-v8';
 const FILES = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.json', 'logo.svg', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES))));
 self.addEventListener('fetch', e => {
