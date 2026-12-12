@@ -1,6 +1,6 @@
 /* Once the band agrees something, add it here and re-upload: ['12 Jan', 'Liturgy of Ashes at 80 BPM'] */
 const AGREED = [];
-const EMAIL = 'sautiasali@gmail.com';
+const EMAIL = 'c3314ee0c96191b4a97962206e29784e'; // formsubmit.co email address
 
 const TRACKS = [
 ['Anatomy of the Riot','Love-hate relationship with systems: tension building to liberative revolt.','About 90–100 BPM, heavy stomp',[
